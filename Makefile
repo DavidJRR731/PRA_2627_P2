@@ -16,3 +16,8 @@ clean:
 bin/testBSTree: testBSTree.cpp BSNode.h BSTree.h
 	mkdir -p bin
 	g++ -Wall -Wextra -o bin/testBSTree testBSTree.cpp
+
+
+bin/testBSTreeDict: testBSTreeDict.cpp Dict.h TableEntry.h BSNode.h BSTree.h BSTreeDict.h
+	mkdir -p bin
+	g++ -Wall -Wextra -o bin/testBSTreeDict testBSTreeDict.cpp
